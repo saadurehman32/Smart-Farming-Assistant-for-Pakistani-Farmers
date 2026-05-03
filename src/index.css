@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-primary-dark: #1a4d2e; /* Deep Forest Green */
+  --color-primary: #4f6f52;      /* Moss Green */
+  --color-secondary: #f5e8c7;    /* Wheat/Cream */
+  --color-accent: #e8c872;       /* Harvest Gold */
+  --color-background: #fbfada;   /* Soft Ivory */
+}
+
+@layer base {
+  body {
+    @apply bg-background text-primary-dark font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-primary-dark;
+  }
+}
+
+.chat-bubble-received {
+  @apply bg-white border border-secondary shadow-sm rounded-2xl rounded-tl-none p-4 max-w-[85%];
+}
+
+.chat-bubble-sent {
+  @apply bg-primary text-white shadow-sm rounded-2xl rounded-tr-none p-4 max-w-[85%] self-end;
+}
+
+.glass-header {
+  @apply bg-primary-dark/90 backdrop-blur-md sticky top-0 z-50 border-b border-primary/20;
+}

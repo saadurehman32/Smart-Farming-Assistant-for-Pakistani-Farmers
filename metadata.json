@@ -1,0 +1,6 @@
+{
+  "name": "KisanAI",
+  "description": "An expert agricultural assistant for Pakistani farmers providing crop disease diagnosis, irrigation advice, and market price trends in Urdu and English.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["Multimodal AI", "Agricultural Expertise"]
+}
